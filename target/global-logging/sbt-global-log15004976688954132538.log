@@ -1,0 +1,244 @@
+[debug] > Exec(;set _root_.scala.collection.Seq(historyPath := None,shellPrompt := { _ => "" },SettingKey[_root_.scala.Option[_root_.sbt.File]]("sbtStructureOutputFile") in _root_.sbt.Global := _root_.scala.Some(_root_.sbt.file("C:/Users/onedi/AppData/Local/Temp/sbt-structure.xml")),SettingKey[_root_.java.lang.String]("sbtStructureOptions") in _root_.sbt.Global := "download, resolveSourceClassifiers, resolveSbtClassifiers");apply -cp "C:/Users/onedi/AppData/Roaming/JetBrains/IntelliJIdea2024.2/plugins/Scala/repo/org/jetbrains/scala/sbt-structure-extractor_2.12_1.3/2024.2.2/sbt-structure-extractor-2024.2.2.jar" "org.jetbrains.sbt.CreateTasks" "sbt.jetbrains.LogDownloadArtifacts";preferScala2;*/*:dumpStructure, Some(24367382-8846-4186-b546-43f59f6da401), Some(CommandSource(console0)))
+[debug] > Exec(set _root_.scala.collection.Seq(historyPath := None,shellPrompt := { _ => "" },SettingKey[_root_.scala.Option[_root_.sbt.File]]("sbtStructureOutputFile") in _root_.sbt.Global := _root_.scala.Some(_root_.sbt.file("C:/Users/onedi/AppData/Local/Temp/sbt-structure.xml")),SettingKey[_root_.java.lang.String]("sbtStructureOptions") in _root_.sbt.Global := "download, resolveSourceClassifiers, resolveSbtClassifiers"), None, Some(CommandSource(console0)))
+[info] Defining Global / sbtStructureOptions, Global / sbtStructureOutputFile and 1 others.
+[info] The new values will be used by cleanKeepGlobs
+[info] 	Run `last` for details.
+[debug] Defining 
+[debug] 	Global / sbtStructureOptions
+[debug] 	Global / sbtStructureOutputFile
+[debug] 	history
+[debug] 	shellPrompt
+[debug] 
+[debug] The new values will be used by 
+[debug] 	cleanKeepGlobs
+[info] Reapplying settings...
+[info] set current project to mini-swif-device-compliance (in build file:/D:/Demo/untitled1/)
+[debug] > Exec(apply -cp "C:/Users/onedi/AppData/Roaming/JetBrains/IntelliJIdea2024.2/plugins/Scala/repo/org/jetbrains/scala/sbt-structure-extractor_2.12_1.3/2024.2.2/sbt-structure-extractor-2024.2.2.jar" "org.jetbrains.sbt.CreateTasks" "sbt.jetbrains.LogDownloadArtifacts", None, Some(CommandSource(console0)))
+[info] Applying State transformations org.jetbrains.sbt.CreateTasks, sbt.jetbrains.LogDownloadArtifacts from C:/Users/onedi/AppData/Roaming/JetBrains/IntelliJIdea2024.2/plugins/Scala/repo/org/jetbrains/scala/sbt-structure-extractor_2.12_1.3/2024.2.2/sbt-structure-extractor-2024.2.2.jar
+[info] Reapplying settings...
+[info] set current project to mini-swif-device-compliance (in build file:/D:/Demo/untitled1/)
+[info] Reapplying settings...
+[info] set current project to mini-swif-device-compliance (in build file:/D:/Demo/untitled1/)
+[debug] > Exec(preferScala2, None, Some(CommandSource(console0)))
+[debug] > Exec(*/*:dumpStructure, None, Some(CommandSource(console0)))
+[debug] Evaluating tasks: Global / dumpStructure
+[warn] sbt 0.13 shell syntax is deprecated; use slash syntax instead: Global / dumpStructure
+[debug] Running task... Cancel: Signal, check cycles: false, forcegc: true
+[info] downloading https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-quick_3/2.9.0/caliban-quick_3-2.9.0.pom
+[info] downloading https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban_3/2.9.0/caliban_3-2.9.0.pom
+[info] downloaded https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-quick_3/2.9.0/caliban-quick_3-2.9.0.pom
+[info] downloaded https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban_3/2.9.0/caliban_3-2.9.0.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio_3/2.1.9/zio_3-2.1.9.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-query_3/0.7.6/zio-query_3-0.7.6.pom
+[info] downloading https://repo1.maven.org/maven2/com/lihaoyi/fastparse_3/3.1.1/fastparse_3-3.1.1.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-streams_3/2.1.9/zio-streams_3-2.1.9.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-http_3/3.0.1/zio-http_3-3.0.1.pom
+[info] downloading https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-macros_3/2.9.0/caliban-macros_3-2.9.0.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio_3/2.1.9/zio_3-2.1.9.pom
+[info] downloading https://repo1.maven.org/maven2/com/github/plokhotnyuk/jsoniter-scala/jsoniter-scala-core_3/2.30.11/jsoniter-scala-core_3-2.30.11.pom
+[info] downloaded https://repo1.maven.org/maven2/com/lihaoyi/fastparse_3/3.1.1/fastparse_3-3.1.1.pom
+[info] downloaded https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-macros_3/2.9.0/caliban-macros_3-2.9.0.pom
+[info] downloaded https://repo1.maven.org/maven2/com/github/plokhotnyuk/jsoniter-scala/jsoniter-scala-core_3/2.30.11/jsoniter-scala-core_3-2.30.11.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-http_3/3.0.1/zio-http_3-3.0.1.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-query_3/0.7.6/zio-query_3-0.7.6.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-streams_3/2.1.9/zio-streams_3-2.1.9.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-stacktracer_3/2.1.9/zio-stacktracer_3-2.1.9.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-codec-http/4.1.112.Final/netty-codec-http-4.1.112.Final.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema-protobuf_3/1.4.1/zio-schema-protobuf_3-1.4.1.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema-json_3/1.4.1/zio-schema-json_3-1.4.1.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-internal-macros_3/2.1.9/zio-internal-macros_3-2.1.9.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-handler-proxy/4.1.112.Final/netty-handler-proxy-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema-json_3/1.4.1/zio-schema-json_3-1.4.1.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-epoll/4.1.112.Final/netty-transport-native-epoll-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-codec-http/4.1.112.Final/netty-codec-http-4.1.112.Final.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema_3/1.4.1/zio-schema_3-1.4.1.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema-protobuf_3/1.4.1/zio-schema-protobuf_3-1.4.1.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-kqueue/4.1.112.Final/netty-transport-native-kqueue-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema_3/1.4.1/zio-schema_3-1.4.1.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-kqueue/4.1.112.Final/netty-transport-native-kqueue-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-epoll/4.1.112.Final/netty-transport-native-epoll-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-handler-proxy/4.1.112.Final/netty-handler-proxy-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-internal-macros_3/2.1.9/zio-internal-macros_3-2.1.9.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-stacktracer_3/2.1.9/zio-stacktracer_3-2.1.9.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-parent/4.1.112.Final/netty-parent-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-parent/4.1.112.Final/netty-parent-4.1.112.Final.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-prelude_3/1.0.0-RC28/zio-prelude_3-1.0.0-RC28.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-handler/4.1.112.Final/netty-handler-4.1.112.Final.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-classes-kqueue/4.1.112.Final/netty-transport-classes-kqueue-4.1.112.Final.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema-macros_3/1.4.1/zio-schema-macros_3-1.4.1.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema-derivation_3/1.4.1/zio-schema-derivation_3-1.4.1.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-unix-common/4.1.112.Final/netty-transport-native-unix-common-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema-macros_3/1.4.1/zio-schema-macros_3-1.4.1.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-codec/4.1.112.Final/netty-codec-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-unix-common/4.1.112.Final/netty-transport-native-unix-common-4.1.112.Final.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-codec-socks/4.1.112.Final/netty-codec-socks-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-classes-kqueue/4.1.112.Final/netty-transport-classes-kqueue-4.1.112.Final.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport/4.1.112.Final/netty-transport-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema-derivation_3/1.4.1/zio-schema-derivation_3-1.4.1.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-common/4.1.112.Final/netty-common-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-codec/4.1.112.Final/netty-codec-4.1.112.Final.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-constraintless_3/0.3.3/zio-constraintless_3-0.3.3.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-handler/4.1.112.Final/netty-handler-4.1.112.Final.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-json_3/0.7.2/zio-json_3-0.7.2.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-common/4.1.112.Final/netty-common-4.1.112.Final.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-classes-epoll/4.1.112.Final/netty-transport-classes-epoll-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport/4.1.112.Final/netty-transport-4.1.112.Final.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-buffer/4.1.112.Final/netty-buffer-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-constraintless_3/0.3.3/zio-constraintless_3-0.3.3.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-prelude_3/1.0.0-RC28/zio-prelude_3-1.0.0-RC28.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-codec-socks/4.1.112.Final/netty-codec-socks-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-classes-epoll/4.1.112.Final/netty-transport-classes-epoll-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-buffer/4.1.112.Final/netty-buffer-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-json_3/0.7.2/zio-json_3-0.7.2.pom
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-prelude-macros_3/1.0.0-RC28/zio-prelude-macros_3-1.0.0-RC28.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-resolver/4.1.112.Final/netty-resolver-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-resolver/4.1.112.Final/netty-resolver-4.1.112.Final.pom
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-prelude-macros_3/1.0.0-RC28/zio-prelude-macros_3-1.0.0-RC28.pom
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport/4.1.112.Final/netty-transport-4.1.112.Final.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-prelude-macros_3/1.0.0-RC28/zio-prelude-macros_3-1.0.0-RC28.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-prelude_3/1.0.0-RC28/zio-prelude_3-1.0.0-RC28.jar
+[info] downloading https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-quick_3/2.9.0/caliban-quick_3-2.9.0.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-query_3/0.7.6/zio-query_3-0.7.6.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema-json_3/1.4.1/zio-schema-json_3-1.4.1.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema-json_3/1.4.1/zio-schema-json_3-1.4.1.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-buffer/4.1.112.Final/netty-buffer-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport/4.1.112.Final/netty-transport-4.1.112.Final.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-codec-socks/4.1.112.Final/netty-codec-socks-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-buffer/4.1.112.Final/netty-buffer-4.1.112.Final.jar
+[info] downloading https://repo1.maven.org/maven2/com/lihaoyi/fastparse_3/3.1.1/fastparse_3-3.1.1.jar
+[info] downloaded https://repo1.maven.org/maven2/com/lihaoyi/fastparse_3/3.1.1/fastparse_3-3.1.1.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-epoll/4.1.112.Final/netty-transport-native-epoll-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-codec-socks/4.1.112.Final/netty-codec-socks-4.1.112.Final.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-epoll/4.1.112.Final/netty-transport-native-epoll-4.1.112.Final-linux-x86_64.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-epoll/4.1.112.Final/netty-transport-native-epoll-4.1.112.Final-linux-x86_64.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-kqueue/4.1.112.Final/netty-transport-native-kqueue-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-quick_3/2.9.0/caliban-quick_3-2.9.0.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio_3/2.1.9/zio_3-2.1.9.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-epoll/4.1.112.Final/netty-transport-native-epoll-4.1.112.Final.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-codec/4.1.112.Final/netty-codec-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-codec/4.1.112.Final/netty-codec-4.1.112.Final.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-kqueue/4.1.112.Final/netty-transport-native-kqueue-4.1.112.Final-osx-x86_64.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-kqueue/4.1.112.Final/netty-transport-native-kqueue-4.1.112.Final-osx-x86_64.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-handler-proxy/4.1.112.Final/netty-handler-proxy-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-handler-proxy/4.1.112.Final/netty-handler-proxy-4.1.112.Final.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-streams_3/2.1.9/zio-streams_3-2.1.9.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-prelude_3/1.0.0-RC28/zio-prelude_3-1.0.0-RC28.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-resolver/4.1.112.Final/netty-resolver-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-resolver/4.1.112.Final/netty-resolver-4.1.112.Final.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-unix-common/4.1.112.Final/netty-transport-native-unix-common-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-unix-common/4.1.112.Final/netty-transport-native-unix-common-4.1.112.Final.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-stacktracer_3/2.1.9/zio-stacktracer_3-2.1.9.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-query_3/0.7.6/zio-query_3-0.7.6.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema-macros_3/1.4.1/zio-schema-macros_3-1.4.1.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio_3/2.1.9/zio_3-2.1.9.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-epoll/4.1.112.Final/netty-transport-native-epoll-4.1.112.Final-linux-aarch_64.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-prelude-macros_3/1.0.0-RC28/zio-prelude-macros_3-1.0.0-RC28.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema-derivation_3/1.4.1/zio-schema-derivation_3-1.4.1.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-streams_3/2.1.9/zio-streams_3-2.1.9.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-http_3/3.0.1/zio-http_3-3.0.1.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema-derivation_3/1.4.1/zio-schema-derivation_3-1.4.1.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-json_3/0.7.2/zio-json_3-0.7.2.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema-macros_3/1.4.1/zio-schema-macros_3-1.4.1.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-constraintless_3/0.3.3/zio-constraintless_3-0.3.3.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-stacktracer_3/2.1.9/zio-stacktracer_3-2.1.9.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema-protobuf_3/1.4.1/zio-schema-protobuf_3-1.4.1.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-epoll/4.1.112.Final/netty-transport-native-epoll-4.1.112.Final-linux-aarch_64.jar
+[info] downloading https://repo1.maven.org/maven2/com/github/plokhotnyuk/jsoniter-scala/jsoniter-scala-core_3/2.30.11/jsoniter-scala-core_3-2.30.11.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema-protobuf_3/1.4.1/zio-schema-protobuf_3-1.4.1.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema_3/1.4.1/zio-schema_3-1.4.1.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-constraintless_3/0.3.3/zio-constraintless_3-0.3.3.jar
+[info] downloading https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-macros_3/2.9.0/caliban-macros_3-2.9.0.jar
+[info] downloaded https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-macros_3/2.9.0/caliban-macros_3-2.9.0.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-codec-http/4.1.112.Final/netty-codec-http-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema_3/1.4.1/zio-schema_3-1.4.1.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-internal-macros_3/2.1.9/zio-internal-macros_3-2.1.9.jar
+[info] downloaded https://repo1.maven.org/maven2/com/github/plokhotnyuk/jsoniter-scala/jsoniter-scala-core_3/2.30.11/jsoniter-scala-core_3-2.30.11.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-classes-kqueue/4.1.112.Final/netty-transport-classes-kqueue-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-http_3/3.0.1/zio-http_3-3.0.1.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-classes-epoll/4.1.112.Final/netty-transport-classes-epoll-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-codec-http/4.1.112.Final/netty-codec-http-4.1.112.Final.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-handler/4.1.112.Final/netty-handler-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-json_3/0.7.2/zio-json_3-0.7.2.jar
+[info] downloading https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban_3/2.9.0/caliban_3-2.9.0.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-classes-epoll/4.1.112.Final/netty-transport-classes-epoll-4.1.112.Final.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-common/4.1.112.Final/netty-common-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-kqueue/4.1.112.Final/netty-transport-native-kqueue-4.1.112.Final.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-kqueue/4.1.112.Final/netty-transport-native-kqueue-4.1.112.Final-osx-aarch_64.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-classes-kqueue/4.1.112.Final/netty-transport-classes-kqueue-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-handler/4.1.112.Final/netty-handler-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-internal-macros_3/2.1.9/zio-internal-macros_3-2.1.9.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-kqueue/4.1.112.Final/netty-transport-native-kqueue-4.1.112.Final-osx-aarch_64.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-common/4.1.112.Final/netty-common-4.1.112.Final.jar
+[info] downloaded https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban_3/2.9.0/caliban_3-2.9.0.jar
+[info] downloading https://repo1.maven.org/maven2/com/github/plokhotnyuk/jsoniter-scala/jsoniter-scala-core_3/2.30.11/jsoniter-scala-core_3-2.30.11-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-constraintless_3/0.3.3/zio-constraintless_3-0.3.3-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-unix-common/4.1.112.Final/netty-transport-native-unix-common-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema-macros_3/1.4.1/zio-schema-macros_3-1.4.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-resolver/4.1.112.Final/netty-resolver-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-handler/4.1.112.Final/netty-handler-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-unix-common/4.1.112.Final/netty-transport-native-unix-common-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio_3/2.1.9/zio_3-2.1.9-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-resolver/4.1.112.Final/netty-resolver-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-macros_3/2.9.0/caliban-macros_3-2.9.0-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-constraintless_3/0.3.3/zio-constraintless_3-0.3.3-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-json_3/0.7.2/zio-json_3-0.7.2-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-handler/4.1.112.Final/netty-handler-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-handler-proxy/4.1.112.Final/netty-handler-proxy-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-handler-proxy/4.1.112.Final/netty-handler-proxy-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema-derivation_3/1.4.1/zio-schema-derivation_3-1.4.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/com/github/plokhotnyuk/jsoniter-scala/jsoniter-scala-core_3/2.30.11/jsoniter-scala-core_3-2.30.11-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema-protobuf_3/1.4.1/zio-schema-protobuf_3-1.4.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema-macros_3/1.4.1/zio-schema-macros_3-1.4.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport/4.1.112.Final/netty-transport-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema-derivation_3/1.4.1/zio-schema-derivation_3-1.4.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-epoll/4.1.112.Final/netty-transport-native-epoll-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-json_3/0.7.2/zio-json_3-0.7.2-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-buffer/4.1.112.Final/netty-buffer-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema-protobuf_3/1.4.1/zio-schema-protobuf_3-1.4.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema-json_3/1.4.1/zio-schema-json_3-1.4.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-macros_3/2.9.0/caliban-macros_3-2.9.0-sources.jar
+[info] downloading https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-quick_3/2.9.0/caliban-quick_3-2.9.0-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport/4.1.112.Final/netty-transport-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/com/lihaoyi/fastparse_3/3.1.1/fastparse_3-3.1.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-epoll/4.1.112.Final/netty-transport-native-epoll-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-internal-macros_3/2.1.9/zio-internal-macros_3-2.1.9-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/com/lihaoyi/fastparse_3/3.1.1/fastparse_3-3.1.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-native-kqueue/4.1.112.Final/netty-transport-native-kqueue-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-buffer/4.1.112.Final/netty-buffer-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban_3/2.9.0/caliban_3-2.9.0-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-native-kqueue/4.1.112.Final/netty-transport-native-kqueue-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-schema_3/1.4.1/zio-schema_3-1.4.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio_3/2.1.9/zio_3-2.1.9-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-codec-socks/4.1.112.Final/netty-codec-socks-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-codec-socks/4.1.112.Final/netty-codec-socks-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-query_3/0.7.6/zio-query_3-0.7.6-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-quick_3/2.9.0/caliban-quick_3-2.9.0-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-prelude-macros_3/1.0.0-RC28/zio-prelude-macros_3-1.0.0-RC28-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema_3/1.4.1/zio-schema_3-1.4.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-stacktracer_3/2.1.9/zio-stacktracer_3-2.1.9-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-schema-json_3/1.4.1/zio-schema-json_3-1.4.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-http_3/3.0.1/zio-http_3-3.0.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-internal-macros_3/2.1.9/zio-internal-macros_3-2.1.9-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-codec-http/4.1.112.Final/netty-codec-http-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban_3/2.9.0/caliban_3-2.9.0-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-classes-kqueue/4.1.112.Final/netty-transport-classes-kqueue-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-http_3/3.0.1/zio-http_3-3.0.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-prelude_3/1.0.0-RC28/zio-prelude_3-1.0.0-RC28-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-prelude-macros_3/1.0.0-RC28/zio-prelude-macros_3-1.0.0-RC28-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-codec/4.1.112.Final/netty-codec-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-stacktracer_3/2.1.9/zio-stacktracer_3-2.1.9-sources.jar
+[info] downloading https://repo1.maven.org/maven2/dev/zio/zio-streams_3/2.1.9/zio-streams_3-2.1.9-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-classes-kqueue/4.1.112.Final/netty-transport-classes-kqueue-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-transport-classes-epoll/4.1.112.Final/netty-transport-classes-epoll-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-codec-http/4.1.112.Final/netty-codec-http-4.1.112.Final-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/netty/netty-common/4.1.112.Final/netty-common-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-codec/4.1.112.Final/netty-codec-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-query_3/0.7.6/zio-query_3-0.7.6-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-transport-classes-epoll/4.1.112.Final/netty-transport-classes-epoll-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/netty/netty-common/4.1.112.Final/netty-common-4.1.112.Final-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-streams_3/2.1.9/zio-streams_3-2.1.9-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/dev/zio/zio-prelude_3/1.0.0-RC28/zio-prelude_3-1.0.0-RC28-sources.jar
+[info] Writing structure to C:\Users\onedi\AppData\Local\Temp\sbt-structure.xml...
+[info] Done.
+[success] Total time: 11 s, completed Nov 16, 2025, 1:36:22 PM
+[debug] > Exec(shell, None, None)

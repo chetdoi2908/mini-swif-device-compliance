@@ -1,0 +1,4 @@
+[debug] > Exec(show javaHome, None, None)
+[debug] Evaluating tasks: javaHome
+[info] None
+[debug] > Exec(idea-shell, None, None)

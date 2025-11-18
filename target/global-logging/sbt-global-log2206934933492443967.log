@@ -1,0 +1,230 @@
+[debug] > Exec(;set _root_.scala.collection.Seq(historyPath := None,shellPrompt := { _ => "" },SettingKey[_root_.scala.Option[_root_.sbt.File]]("sbtStructureOutputFile") in _root_.sbt.Global := _root_.scala.Some(_root_.sbt.file("C:/Users/onedi/AppData/Local/Temp/sbt-structure.xml")),SettingKey[_root_.java.lang.String]("sbtStructureOptions") in _root_.sbt.Global := "download, resolveSourceClassifiers, resolveSbtClassifiers");apply -cp "C:/Users/onedi/AppData/Roaming/JetBrains/IntelliJIdea2024.2/plugins/Scala/repo/org/jetbrains/scala/sbt-structure-extractor_2.12_1.3/2024.2.2/sbt-structure-extractor-2024.2.2.jar" "org.jetbrains.sbt.CreateTasks" "sbt.jetbrains.LogDownloadArtifacts";preferScala2;*/*:dumpStructure, Some(99f853d6-538f-4ea2-9347-092ebfd441ad), Some(CommandSource(console0)))
+[debug] > Exec(set _root_.scala.collection.Seq(historyPath := None,shellPrompt := { _ => "" },SettingKey[_root_.scala.Option[_root_.sbt.File]]("sbtStructureOutputFile") in _root_.sbt.Global := _root_.scala.Some(_root_.sbt.file("C:/Users/onedi/AppData/Local/Temp/sbt-structure.xml")),SettingKey[_root_.java.lang.String]("sbtStructureOptions") in _root_.sbt.Global := "download, resolveSourceClassifiers, resolveSbtClassifiers"), None, Some(CommandSource(console0)))
+[info] Defining Global / sbtStructureOptions, Global / sbtStructureOutputFile and 1 others.
+[info] The new values will be used by cleanKeepGlobs
+[info] 	Run `last` for details.
+[debug] Defining 
+[debug] 	Global / sbtStructureOptions
+[debug] 	Global / sbtStructureOutputFile
+[debug] 	history
+[debug] 	shellPrompt
+[debug] 
+[debug] The new values will be used by 
+[debug] 	cleanKeepGlobs
+[info] Reapplying settings...
+[info] set current project to device-monitor (in build file:/D:/Demo/untitled1/)
+[debug] > Exec(apply -cp "C:/Users/onedi/AppData/Roaming/JetBrains/IntelliJIdea2024.2/plugins/Scala/repo/org/jetbrains/scala/sbt-structure-extractor_2.12_1.3/2024.2.2/sbt-structure-extractor-2024.2.2.jar" "org.jetbrains.sbt.CreateTasks" "sbt.jetbrains.LogDownloadArtifacts", None, Some(CommandSource(console0)))
+[info] Applying State transformations org.jetbrains.sbt.CreateTasks, sbt.jetbrains.LogDownloadArtifacts from C:/Users/onedi/AppData/Roaming/JetBrains/IntelliJIdea2024.2/plugins/Scala/repo/org/jetbrains/scala/sbt-structure-extractor_2.12_1.3/2024.2.2/sbt-structure-extractor-2024.2.2.jar
+[info] Reapplying settings...
+[info] set current project to device-monitor (in build file:/D:/Demo/untitled1/)
+[info] Reapplying settings...
+[info] set current project to device-monitor (in build file:/D:/Demo/untitled1/)
+[debug] > Exec(preferScala2, None, Some(CommandSource(console0)))
+[debug] > Exec(*/*:dumpStructure, None, Some(CommandSource(console0)))
+[debug] Evaluating tasks: Global / dumpStructure
+[warn] sbt 0.13 shell syntax is deprecated; use slash syntax instead: Global / dumpStructure
+[debug] Running task... Cancel: Signal, check cycles: false, forcegc: true
+[info] downloading https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-zio-http4s_3/2.6.0/caliban-zio-http4s_3-2.6.0.pom
+[info] downloaded https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-zio-http4s_3/2.6.0/caliban-zio-http4s_3-2.6.0.pom
+[info] downloading https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-zio-http4s_3/2.6.0/caliban-zio-http4s_3-2.6.0.pom.sha1
+[info] downloaded https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-zio-http4s_3/2.6.0/caliban-zio-http4s_3-2.6.0.pom.sha1
+[warn] 
+[warn] 	Note: Unresolved dependencies path:
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/command_2.12/1.10.1/command_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/com/github/mwiede/jsch/0.2.17/jsch-0.2.17-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-lang/scala-library/2.12.19/scala-library-2.12.19-sources.jar
+[info] downloading https://repo1.maven.org/maven2/net/java/dev/jna/jna-platform/5.13.0/jna-platform-5.13.0-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/scripted-plugin_2.12/1.10.1/scripted-plugin_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/zinc-classfile_2.12/1.10.1/zinc-classfile_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/scripted-plugin_2.12/1.10.1/scripted-plugin_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/librarymanagement-core_2.12/1.10.1/librarymanagement-core_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/command_2.12/1.10.1/command_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-lang/scala-compiler/2.12.19/scala-compiler-2.12.19-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/net/java/dev/jna/jna-platform/5.13.0/jna-platform-5.13.0-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/launcher-interface/1.4.3/launcher-interface-1.4.3-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/com/github/mwiede/jsch/0.2.17/jsch-0.2.17-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/main_2.12/1.10.1/main_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/librarymanagement-core_2.12/1.10.1/librarymanagement-core_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/io/get-coursier/lm-coursier-shaded_2.12/2.1.4/lm-coursier-shaded_2.12-2.1.4-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/zinc-classfile_2.12/1.10.1/zinc-classfile_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/sbt/1.10.1/sbt-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/launcher-interface/1.4.3/launcher-interface-1.4.3-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/run_2.12/1.10.1/run_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-lang/scala-library/2.12.19/scala-library-2.12.19-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/librarymanagement-ivy_2.12/1.10.1/librarymanagement-ivy_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/io/get-coursier/lm-coursier-shaded_2.12/2.1.4/lm-coursier-shaded_2.12-2.1.4-sources.jar
+[info] downloading https://repo1.maven.org/maven2/com/eed3si9n/gigahorse-core_2.12/0.7.0/gigahorse-core_2.12-0.7.0-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/sbt/1.10.1/sbt-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-lang/modules/scala-collection-compat_2.12/2.11.0/scala-collection-compat_2.12-2.11.0-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/run_2.12/1.10.1/run_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/jline/jline/2.14.7-sbt-9c3b6aca11c57e339441442bbf58e550cdfecb79/jline-2.14.7-sbt-9c3b6aca11c57e339441442bbf58e550cdfecb79-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/main_2.12/1.10.1/main_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/zinc-persist-core-assembly/1.10.1/zinc-persist-core-assembly-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/com/eed3si9n/gigahorse-core_2.12/0.7.0/gigahorse-core_2.12-0.7.0-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/zinc-persist_2.12/1.10.1/zinc-persist_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-lang/modules/scala-collection-compat_2.12/2.11.0/scala-collection-compat_2.12-2.11.0-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/util-cache_2.12/1.10.1/util-cache_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-lang/scala-compiler/2.12.19/scala-compiler-2.12.19-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/util-position_2.12/1.10.1/util-position_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/jline/jline/2.14.7-sbt-9c3b6aca11c57e339441442bbf58e550cdfecb79/jline-2.14.7-sbt-9c3b6aca11c57e339441442bbf58e550cdfecb79-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/protocol_2.12/1.10.1/protocol_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/zinc-persist_2.12/1.10.1/zinc-persist_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/compiler-interface/1.10.1/compiler-interface-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/zinc-persist-core-assembly/1.10.1/zinc-persist-core-assembly-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/task-system_2.12/1.10.1/task-system_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/librarymanagement-ivy_2.12/1.10.1/librarymanagement-ivy_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/testing_2.12/1.10.1/testing_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/util-position_2.12/1.10.1/util-position_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/logic_2.12/1.10.1/logic_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/protocol_2.12/1.10.1/protocol_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/jline/jline-native/3.24.1/jline-native-3.24.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/compiler-interface/1.10.1/compiler-interface-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/zinc-apiinfo_2.12/1.10.1/zinc-apiinfo_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/testing_2.12/1.10.1/testing_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/tasks_2.12/1.10.1/tasks_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/task-system_2.12/1.10.1/task-system_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/jline/jline-terminal-jna/3.24.1/jline-terminal-jna-3.24.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/util-cache_2.12/1.10.1/util-cache_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/jline/jline-terminal-jansi/3.24.1/jline-terminal-jansi-3.24.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/logic_2.12/1.10.1/logic_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/core-macros_2.12/1.10.1/core-macros_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/jline/jline-native/3.24.1/jline-native-3.24.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/zinc-classpath_2.12/1.10.1/zinc-classpath_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/zinc-apiinfo_2.12/1.10.1/zinc-apiinfo_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/util-relation_2.12/1.10.1/util-relation_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/tasks_2.12/1.10.1/tasks_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/ivy/ivy/2.3.0-sbt-396a783bba347016e7fe30dacc60d355be607fe2/ivy-2.3.0-sbt-396a783bba347016e7fe30dacc60d355be607fe2-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/jline/jline-terminal-jna/3.24.1/jline-terminal-jna-3.24.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/completion_2.12/1.10.1/completion_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/util-relation_2.12/1.10.1/util-relation_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/net/java/dev/jna/jna/5.13.0/jna-5.13.0-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/completion_2.12/1.10.1/completion_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/jline/jline-style/3.24.1/jline-style-3.24.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/core-macros_2.12/1.10.1/core-macros_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/io_2.12/1.10.0/io_2.12-1.10.0-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/net/java/dev/jna/jna/5.13.0/jna-5.13.0-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-lang/scala-reflect/2.12.19/scala-reflect-2.12.19-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/ivy/ivy/2.3.0-sbt-396a783bba347016e7fe30dacc60d355be607fe2/ivy-2.3.0-sbt-396a783bba347016e7fe30dacc60d355be607fe2-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/zinc_2.12/1.10.1/zinc_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/jline/jline-terminal-jansi/3.24.1/jline-terminal-jansi-3.24.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/zinc-core_2.12/1.10.1/zinc-core_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/io_2.12/1.10.0/io_2.12-1.10.0-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/actions_2.12/1.10.1/actions_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/zinc-classpath_2.12/1.10.1/zinc-classpath_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/util-interface/1.10.1/util-interface-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/zinc_2.12/1.10.1/zinc_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/main-settings_2.12/1.10.1/main-settings_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/zinc-core_2.12/1.10.1/zinc-core_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/com/eed3si9n/gigahorse-apache-http_2.12/0.7.0/gigahorse-apache-http_2.12-0.7.0-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/actions_2.12/1.10.1/actions_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/jline/jline-terminal/3.24.1/jline-terminal-3.24.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-lang/scala-reflect/2.12.19/scala-reflect-2.12.19-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/zinc-compile-core_2.12/1.10.1/zinc-compile-core_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/com/eed3si9n/gigahorse-apache-http_2.12/0.7.0/gigahorse-apache-http_2.12-0.7.0-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/util-control_2.12/1.10.1/util-control_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/main-settings_2.12/1.10.1/main-settings_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/collections_2.12/1.10.1/collections_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/util-interface/1.10.1/util-interface-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/com/eed3si9n/shaded-apache-httpasyncclient/0.7.0/shaded-apache-httpasyncclient-0.7.0-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/jline/jline-style/3.24.1/jline-style-3.24.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/util-tracking_2.12/1.10.1/util-tracking_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/util-control_2.12/1.10.1/util-control_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/util-logging_2.12/1.10.1/util-logging_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/jline/jline-terminal/3.24.1/jline-terminal-3.24.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/ipcsocket/ipcsocket/1.6.2/ipcsocket-1.6.2-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/collections_2.12/1.10.1/collections_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/jline/jline-reader/3.24.1/jline-reader-3.24.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/com/eed3si9n/shaded-apache-httpasyncclient/0.7.0/shaded-apache-httpasyncclient-0.7.0-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/zinc-lm-integration_2.12/1.10.1/zinc-lm-integration_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/zinc-compile-core_2.12/1.10.1/zinc-compile-core_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/zinc-compile_2.12/1.10.1/zinc-compile_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/util-tracking_2.12/1.10.1/util-tracking_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/test-agent/1.10.1/test-agent-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/zinc-lm-integration_2.12/1.10.1/zinc-lm-integration_2.12-1.10.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/jline/jline-builtins/3.24.1/jline-builtins-3.24.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/jline/jline-reader/3.24.1/jline-reader-3.24.1-sources.jar
+[info] downloading https://repo1.maven.org/maven2/org/scala-sbt/compiler-bridge_2.12/1.10.1/compiler-bridge_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/zinc-compile_2.12/1.10.1/zinc-compile_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/util-logging_2.12/1.10.1/util-logging_2.12-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/test-agent/1.10.1/test-agent-1.10.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/ipcsocket/ipcsocket/1.6.2/ipcsocket-1.6.2-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/jline/jline-builtins/3.24.1/jline-builtins-3.24.1-sources.jar
+[info] downloaded https://repo1.maven.org/maven2/org/scala-sbt/compiler-bridge_2.12/1.10.1/compiler-bridge_2.12-1.10.1-sources.jar
+[error] sbt.librarymanagement.ResolveException: Error downloading com.github.ghostdogpr:caliban-zio-http4s_3:2.6.0
+[error]   Not found
+[error]   Not found
+[error]   not found: C:\Users\onedi\.ivy2\localcom.github.ghostdogpr\caliban-zio-http4s_3\2.6.0\ivys\ivy.xml
+[error]   not found: https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-zio-http4s_3/2.6.0/caliban-zio-http4s_3-2.6.0.pom
+[error] 	at lmcoursier.CoursierDependencyResolution.unresolvedWarningOrThrow(CoursierDependencyResolution.scala:346)
+[error] 	at lmcoursier.CoursierDependencyResolution.$anonfun$update$39(CoursierDependencyResolution.scala:315)
+[error] 	at scala.util.Either$LeftProjection.map(Either.scala:573)
+[error] 	at lmcoursier.CoursierDependencyResolution.update(CoursierDependencyResolution.scala:315)
+[error] 	at sbt.librarymanagement.DependencyResolution.update(DependencyResolution.scala:60)
+[error] 	at sbt.internal.LibraryManagement$.resolve$1(LibraryManagement.scala:60)
+[error] 	at sbt.internal.LibraryManagement$.$anonfun$cachedUpdate$12(LibraryManagement.scala:142)
+[error] 	at sbt.util.Tracked$.$anonfun$lastOutput$1(Tracked.scala:74)
+[error] 	at sbt.internal.LibraryManagement$.$anonfun$cachedUpdate$11(LibraryManagement.scala:144)
+[error] 	at sbt.internal.LibraryManagement$.$anonfun$cachedUpdate$11$adapted(LibraryManagement.scala:131)
+[error] 	at sbt.util.Tracked$.$anonfun$inputChangedW$1(Tracked.scala:220)
+[error] 	at sbt.internal.LibraryManagement$.cachedUpdate(LibraryManagement.scala:169)
+[error] 	at sbt.Classpaths$.$anonfun$updateTask0$1(Defaults.scala:3867)
+[error] 	at scala.Function1.$anonfun$compose$1(Function1.scala:49)
+[error] 	at sbt.internal.util.$tilde$greater.$anonfun$$u2219$1(TypeFunctions.scala:63)
+[error] 	at sbt.std.Transform$$anon$4.work(Transform.scala:69)
+[error] 	at sbt.Execute.$anonfun$submit$2(Execute.scala:283)
+[error] 	at sbt.internal.util.ErrorHandling$.wideConvert(ErrorHandling.scala:24)
+[error] 	at sbt.Execute.work(Execute.scala:292)
+[error] 	at sbt.Execute.$anonfun$submit$1(Execute.scala:283)
+[error] 	at sbt.ConcurrentRestrictions$$anon$4.$anonfun$submitValid$1(ConcurrentRestrictions.scala:265)
+[error] 	at sbt.CompletionService$$anon$2.call(CompletionService.scala:65)
+[error] 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+[error] 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+[error] 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+[error] 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+[error] 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+[error] 	at java.lang.Thread.run(Thread.java:748)
+[error] sbt.librarymanagement.ResolveException: Error downloading com.github.ghostdogpr:caliban-zio-http4s_3:2.6.0
+[error]   Not found
+[error]   Not found
+[error]   not found: C:\Users\onedi\.ivy2\localcom.github.ghostdogpr\caliban-zio-http4s_3\2.6.0\ivys\ivy.xml
+[error]   not found: https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-zio-http4s_3/2.6.0/caliban-zio-http4s_3-2.6.0.pom
+[error] 	at lmcoursier.CoursierDependencyResolution.unresolvedWarningOrThrow(CoursierDependencyResolution.scala:346)
+[error] 	at lmcoursier.CoursierDependencyResolution.$anonfun$update$39(CoursierDependencyResolution.scala:315)
+[error] 	at scala.util.Either$LeftProjection.map(Either.scala:573)
+[error] 	at lmcoursier.CoursierDependencyResolution.update(CoursierDependencyResolution.scala:315)
+[error] 	at sbt.librarymanagement.DependencyResolution.update(DependencyResolution.scala:60)
+[error] 	at sbt.internal.LibraryManagement$.resolve$1(LibraryManagement.scala:60)
+[error] 	at sbt.internal.LibraryManagement$.$anonfun$cachedUpdate$12(LibraryManagement.scala:142)
+[error] 	at sbt.util.Tracked$.$anonfun$lastOutput$1(Tracked.scala:74)
+[error] 	at sbt.internal.LibraryManagement$.$anonfun$cachedUpdate$11(LibraryManagement.scala:144)
+[error] 	at sbt.internal.LibraryManagement$.$anonfun$cachedUpdate$11$adapted(LibraryManagement.scala:131)
+[error] 	at sbt.util.Tracked$.$anonfun$inputChangedW$1(Tracked.scala:220)
+[error] 	at sbt.internal.LibraryManagement$.cachedUpdate(LibraryManagement.scala:169)
+[error] 	at sbt.Classpaths$.$anonfun$updateTask0$1(Defaults.scala:3867)
+[error] 	at scala.Function1.$anonfun$compose$1(Function1.scala:49)
+[error] 	at sbt.internal.util.$tilde$greater.$anonfun$$u2219$1(TypeFunctions.scala:63)
+[error] 	at sbt.std.Transform$$anon$4.work(Transform.scala:69)
+[error] 	at sbt.Execute.$anonfun$submit$2(Execute.scala:283)
+[error] 	at sbt.internal.util.ErrorHandling$.wideConvert(ErrorHandling.scala:24)
+[error] 	at sbt.Execute.work(Execute.scala:292)
+[error] 	at sbt.Execute.$anonfun$submit$1(Execute.scala:283)
+[error] 	at sbt.ConcurrentRestrictions$$anon$4.$anonfun$submitValid$1(ConcurrentRestrictions.scala:265)
+[error] 	at sbt.CompletionService$$anon$2.call(CompletionService.scala:65)
+[error] 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+[error] 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+[error] 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+[error] 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+[error] 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+[error] 	at java.lang.Thread.run(Thread.java:748)
+[error] (update) sbt.librarymanagement.ResolveException: Error downloading com.github.ghostdogpr:caliban-zio-http4s_3:2.6.0
+[error]   Not found
+[error]   Not found
+[error]   not found: C:\Users\onedi\.ivy2\localcom.github.ghostdogpr\caliban-zio-http4s_3\2.6.0\ivys\ivy.xml
+[error]   not found: https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-zio-http4s_3/2.6.0/caliban-zio-http4s_3-2.6.0.pom
+[error] (ssExtractDependencies) sbt.librarymanagement.ResolveException: Error downloading com.github.ghostdogpr:caliban-zio-http4s_3:2.6.0
+[error]   Not found
+[error]   Not found
+[error]   not found: C:\Users\onedi\.ivy2\localcom.github.ghostdogpr\caliban-zio-http4s_3\2.6.0\ivys\ivy.xml
+[error]   not found: https://repo1.maven.org/maven2/com/github/ghostdogpr/caliban-zio-http4s_3/2.6.0/caliban-zio-http4s_3-2.6.0.pom
+[error] Total time: 3 s, completed Nov 15, 2025 1:35:39 PM
+[debug] > Exec(shell, None, None)

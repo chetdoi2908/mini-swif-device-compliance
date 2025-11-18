@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="incrementalityType" value="IDEA" />
+    <profile name="sbt 1" modules="device-monitor,notes-graphql-scala3,untitled1" />
+    <profile name="sbt 2" modules="mini-swif-device-compliance">
+      <parameters>
+        <parameter value="-Xmax-inlines" />
+        <parameter value="512" />
+      </parameters>
+    </profile>
+  </component>
+</project>
